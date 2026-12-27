@@ -34,3 +34,7 @@ Tải file `skill.zip` từ bản đóng gói, tải lên khu vực Skills của
 ## Lưu ý
 
 Đây là **bộ quy tắc**; không chứa ROM, ISO, bản quyền game hay các ảnh bìa gốc của nhà phát hành. Tên game/ảnh nguồn do người dùng đưa cho từng yêu cầu. Khi chỉnh sửa từ nguồn gốc phải giữ đúng logo/nhân vật/bố cục.
+
+## Bàn giao phiên bài đăng & thumb cho Claude (27/12/2026)
+
+Đọc [HANDOFF_CONTENT_THUMBS_2026-12-27.md](HANDOFF_CONTENT_THUMBS_2026-12-27.md) để nắm **các bài đã viết, yêu cầu giọng văn, các game gần đây, lỗi thiết kế cần tránh** và câu lệnh tiếp quản. Đây là tài liệu cho workflow **Fanpage + Discord + thumbnail**, không phải bàn giao code game.
